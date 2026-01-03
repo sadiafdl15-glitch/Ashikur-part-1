@@ -1,0 +1,60 @@
+:root{
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --primarycolor: #fc0;
+  --textcolor: #353535;
+}
+
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6,ul,ol,p,span{
+    margin: 0;
+    padding: 0;
+}
+ul,ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+body{
+     font-family: var(--font-family);
+     color: var(--textcolor);
+
+}
+/* .........................common css ends here...............................*/
+
+
+#navbarSupportedContent ul li a{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 15px;
+line-height: 200%;
+color: var(--textcolor);
+padding: 18px 28px 5px;
+border-bottom: 1px solid transparent;
+}
+
+#navbarSupportedContent ul li .active,
+#navbarSupportedContent ul li a:hover{
+
+    border-color: var(--textcolor);
+}
+
+@media (min-width: 320px) and (max-width: 575px){
+   #navbarSupportedContent ul li a{
+    border: none;
+
+   }
+   #navbarSupportedContent ul li .active{
+    color: var(--primarycolor);
+   }
+    
+}
+
